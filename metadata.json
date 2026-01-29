@@ -1,0 +1,7 @@
+{
+  "name": "Crescent Foundry Academy",
+  "description": "A high-end, minimal learning management platform for Crescent Foundry with departmental hierarchies, interactive modules, quizzes, and an AI-powered knowledge assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
